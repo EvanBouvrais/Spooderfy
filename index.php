@@ -220,7 +220,7 @@ if (
         </section>
 
         <!-- Fenêtre d'ajout d'une musique à une playlist -->
-        <section id="fenetreAjoutPlaylist" class="hidden fixed inset-0 z-[60] items-center justify-center bg-black/60 p-4" aria-labelledby="titreAjoutPlaylist" aria-modal="true" role="dialog">
+        <section id="fenetreAjoutPlaylist" class="hidden fixed inset-0 z-60 items-center justify-center bg-black/60 p-4" aria-labelledby="titreAjoutPlaylist" aria-modal="true" role="dialog">
             
             <div class="w-full max-w-md rounded-xl border-2 border-[#0055FF] bg-[#202A36] p-6">
                 
